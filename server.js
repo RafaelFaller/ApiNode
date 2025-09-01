@@ -78,4 +78,3 @@ app.delete('/users/:id', async (req, res) => {
 
 app.listen(3000)
 
-/*mongodb faller senha rafa123 */
